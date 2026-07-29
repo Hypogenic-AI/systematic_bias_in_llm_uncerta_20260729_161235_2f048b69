@@ -1,0 +1,49 @@
+idea:
+  title: 'Systematic Bias in LLM Uncertainty Calibration: Multi-step Scientific Reasoning
+    vs Single-step Factual Queries'
+  domain: artificial_intelligence
+  hypothesis: 'Large language models exhibit systematic overconfidence in multi-step
+    scientific reasoning tasks compared to single-step factual queries, with calibration
+    error increasing proportionally to reasoning chain length. This bias stems from
+    compounding confidence estimates across reasoning steps without proper uncertainty
+    propagation.
+
+    '
+  background:
+    description: "While LLMs demonstrate impressive reasoning capabilities, their\
+      \ uncertainty calibration\u2014the alignment between predicted confidence and\
+      \ actual accuracy\u2014remains poorly understood across different task types.\
+      \ Multi-step scientific reasoning requires chaining multiple inferences, potentially\
+      \ amplifying calibration errors compared to direct factual retrieval.\n"
+  methodology:
+    approach: Compare uncertainty calibration metrics between single-step factual
+      queries and multi-step scientific reasoning tasks using confidence elicitation
+      and accuracy measurement.
+    steps:
+    - Curate datasets of single-step factual questions and multi-step scientific problems
+      with ground truth answers
+    - Generate model responses with confidence scores using temperature sampling and
+      self-evaluation prompts
+    - Measure calibration error, reliability diagrams, and confidence-accuracy correlation
+      for both task types
+    - Analyze calibration degradation as a function of reasoning chain length and
+      problem complexity
+    metrics:
+    - Expected Calibration Error (ECE)
+    - Brier Score
+    - Confidence-accuracy correlation coefficient
+    - Overconfidence ratio by task type
+  constraints:
+    compute: cpu_only
+    time_limit: 3600
+  metadata:
+    tags:
+    - uncertainty_quantification
+    - model_calibration
+    - scientific_reasoning
+    - bias_analysis
+    idea_id: systematic_bias_in_llm_uncerta_20260729_161235_2f048b69
+    created_at: '2026-07-29T16:12:35.738236'
+    status: submitted
+    github_repo_name: systematic_bias_in_llm_uncerta_20260729_161235_2f048b69
+    github_repo_url: https://github.com/Hypogenic-AI/systematic_bias_in_llm_uncerta_20260729_161235_2f048b69
